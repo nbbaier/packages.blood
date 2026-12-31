@@ -47,5 +47,6 @@
   "trauma": "davidsmorais.github.io/trauma",
   "veinexplorer": "davidsmorais.github.io/vein",
   "vsr": "jonaienq.github.io/vsr-blood",
-  "wasmopt": "ilyasakin.github.io/bloodywasm-optimizer"
+  "wasmopt": "ilyasakin.github.io/bloodywasm-optimizer",
+  "hemostatic":"nbbaier.github.io/hemostatic"
 }
